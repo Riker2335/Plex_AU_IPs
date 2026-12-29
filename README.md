@@ -1,7 +1,7 @@
 # Plex allow list for the UniFi port forward
 
 Builds `plex-allow.txt`, a plain list of IPv4 CIDRs (one per line) that UniFi
-reads as a **Dynamic** list on the "Carbonek - Plex" port forward.
+reads as a **Dynamic** list on the "Plex" port forward.
 
 The list is the union of:
 
@@ -39,7 +39,7 @@ public repo is fine.
 
 ## UniFi
 
-Port forward "Carbonek - Plex" > **From: Limited > List > New List**:
+Port forward "Plex" > **From: Limited > List > New List**:
 
 - Source: **Dynamic**
 - URL: the raw URL above
