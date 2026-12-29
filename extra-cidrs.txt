@@ -1,0 +1,8 @@
+# Optional: extra public IPv4 addresses or CIDR ranges to allow, one per line.
+# Lines starting with # are ignored. Private ranges (192.168.x.x, 10.x.x.x and
+# so on) and documentation ranges are ignored automatically.
+#
+# This repo is public, so do not put anything here you would not want
+# strangers to see.
+#
+# Format: a.b.c.d  or  a.b.c.d/nn
